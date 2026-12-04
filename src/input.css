@@ -124,6 +124,7 @@
     width: calc((100cqw - (var(--visible) - 1) * var(--gap)) / var(--visible));
     flex-shrink: 0;
   }
+  .marquee-reverse .marquee-track { animation-direction: reverse; }
   @keyframes marquee { to { transform: translateX(-50%); } }
   @media (prefers-reduced-motion: reduce) {
     .marquee { overflow-x: auto; -webkit-mask-image: none; mask-image: none; }
