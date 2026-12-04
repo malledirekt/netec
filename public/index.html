@@ -19,7 +19,7 @@
   <body>
     <a href="#contenido" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-full focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-semibold">Saltar al contenido</a>
 
-    <!-- ================= Header ================= -->
+    <!-- ================= Header (Menüstruktur nach neher.de: Produkte als Mega-Menü, Kategorien mit Ankern) ================= -->
     <header class="sticky top-0 z-40 border-b border-line/70 bg-sand/85 backdrop-blur">
       <div class="mx-auto flex h-18 max-w-7xl items-center justify-between gap-6 px-5 lg:px-8">
         <a href="/" class="group flex items-center gap-3" aria-label="Netec Mosquiteras, inicio">
@@ -27,12 +27,82 @@
           <span class="hidden border-l border-line pl-3 text-[11px] leading-tight font-medium tracking-wide text-stone uppercase sm:block">Mosquiteras<br />Mallorca</span>
         </a>
 
-        <nav aria-label="Principal" class="hidden items-center gap-6 text-sm font-medium whitespace-nowrap lg:flex xl:gap-8">
-          <a href="/mosquiteras/" class="text-ink/80 transition hover:text-netec-700">Mosquiteras</a>
-          <a href="/mosquiteras/#proteccion-solar" class="text-ink/80 transition hover:text-netec-700">Protección solar</a>
-          <a href="/tipos-de-tejido/" class="text-ink/80 transition hover:text-netec-700">Tipos de tejido</a>
-          <a href="/sobre-nosotros/" class="text-ink/80 transition hover:text-netec-700">Sobre nosotros</a>
-          <a href="#contacto" class="text-ink/80 transition hover:text-netec-700">Contacto</a>
+        <nav aria-label="Principal" class="hidden h-full items-center gap-1 text-sm font-medium whitespace-nowrap lg:flex xl:gap-3">
+          <!-- Mega-Menü „Productos“: öffnet bei Hover und Tastatur-Fokus, ohne JavaScript -->
+          <div class="group/mm flex h-full items-center">
+            <button type="button" class="inline-flex items-center gap-1.5 rounded-full px-3 py-2 text-ink/80 transition group-focus-within/mm:text-netec-700 group-hover/mm:text-netec-700" aria-haspopup="true">
+              Productos
+              <svg class="size-3.5 transition group-focus-within/mm:rotate-180 group-hover/mm:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="invisible absolute inset-x-0 top-full -translate-y-1 opacity-0 transition duration-200 group-focus-within/mm:visible group-focus-within/mm:translate-y-0 group-focus-within/mm:opacity-100 group-hover/mm:visible group-hover/mm:translate-y-0 group-hover/mm:opacity-100">
+              <div class="border-y border-line bg-white shadow-2xl shadow-ink/10">
+                <div class="mx-auto grid max-w-7xl grid-cols-5 gap-8 px-5 py-9 whitespace-normal lg:px-8">
+                  <div>
+                    <a href="/mosquiteras-para-ventanas/" class="font-semibold text-ink hover:text-netec-700">Mosquiteras para ventanas</a>
+                    <ul class="mt-3 space-y-2 text-stone">
+                      <li><a href="/mosquiteras-para-ventanas/#marco-fijo" class="hover:text-netec-700">Marco fijo</a></li>
+                      <li><a href="/mosquiteras-para-ventanas/#abatible" class="hover:text-netec-700">Abatible y de vaivén</a></li>
+                      <li><a href="/mosquiteras-para-ventanas/#enrollable" class="hover:text-netec-700">Enrollable</a></li>
+                      <li><a href="/mosquiteras-para-ventanas/#ventanas-de-techo" class="hover:text-netec-700">Ventanas de techo</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <a href="/mosquiteras-para-puertas/" class="font-semibold text-ink hover:text-netec-700">Mosquiteras para puertas</a>
+                    <ul class="mt-3 space-y-2 text-stone">
+                      <li><a href="/mosquiteras-para-puertas/#abatible" class="hover:text-netec-700">Puerta abatible</a></li>
+                      <li><a href="/mosquiteras-para-puertas/#vaiven" class="hover:text-netec-700">Puerta de vaivén</a></li>
+                      <li><a href="/mosquiteras-para-puertas/#corredera" class="hover:text-netec-700">Corredera</a></li>
+                      <li><a href="/mosquiteras-para-puertas/#plisada" class="hover:text-netec-700">Plisada</a></li>
+                      <li><a href="/mosquiteras-para-puertas/#electrica" class="hover:text-netec-700">Enrollable eléctrica</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <a href="/tragaluces-y-especiales/" class="font-semibold text-ink hover:text-netec-700">Tragaluces y especiales</a>
+                    <ul class="mt-3 space-y-2 text-stone">
+                      <li><a href="/tragaluces-y-especiales/#tragaluces" class="hover:text-netec-700">Cubiertas para tragaluces</a></li>
+                      <li><a href="/tragaluces-y-especiales/#mascotas" class="hover:text-netec-700">Perros y gatos</a></li>
+                      <li><a href="/tragaluces-y-especiales/#especiales" class="hover:text-netec-700">Soluciones especiales</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <a href="/tipos-de-tejido/" class="font-semibold text-ink hover:text-netec-700">Tipos de tejido</a>
+                    <ul class="mt-3 space-y-2 text-stone">
+                      <li><a href="/tipos-de-tejido/#transpatec" class="hover:text-netec-700">Transpatec</a></li>
+                      <li><a href="/tipos-de-tejido/#polltec" class="hover:text-netec-700">Polltec (antipolen)</a></li>
+                      <li><a href="/tipos-de-tejido/#fibra-de-vidrio" class="hover:text-netec-700">Fibra de vidrio</a></li>
+                      <li><a href="/tipos-de-tejido/#tela-de-gato" class="hover:text-netec-700">Tela para gatos</a></li>
+                      <li><a href="/tipos-de-tejido/#e-smog" class="hover:text-netec-700">Protección E-Smog</a></li>
+                    </ul>
+                  </div>
+                  <div class="rounded-3xl bg-netec-50 p-6">
+                    <p class="font-display text-xl leading-snug font-medium text-ink">¿No sabe qué modelo le conviene?</p>
+                    <p class="mt-2 text-stone">Le asesoramos en su casa y medimos sin compromiso.</p>
+                    <a href="tel:+34971698081" class="mt-4 inline-flex font-semibold text-netec-800 hover:text-netec-600">971 698 081 →</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Dropdown „Protección solar“ (Aufteilung nach seybold-sonnensegel.de: eine Seite, eine Sektion pro Produkt) -->
+          <div class="group/ps relative flex h-full items-center">
+            <button type="button" class="inline-flex items-center gap-1.5 rounded-full px-3 py-2 text-ink/80 transition group-focus-within/ps:text-netec-700 group-hover/ps:text-netec-700" aria-haspopup="true">
+              Protección solar
+              <svg class="size-3.5 transition group-focus-within/ps:rotate-180 group-hover/ps:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="invisible absolute top-full left-0 w-64 -translate-y-1 pt-0 opacity-0 transition duration-200 group-focus-within/ps:visible group-focus-within/ps:translate-y-0 group-focus-within/ps:opacity-100 group-hover/ps:visible group-hover/ps:translate-y-0 group-hover/ps:opacity-100">
+              <ul class="rounded-2xl border border-line bg-white p-2 text-stone shadow-2xl shadow-ink/10">
+                <li><a href="/proteccion-solar/" class="block rounded-xl px-4 py-2.5 font-semibold text-ink hover:bg-netec-50">Resumen protección solar</a></li>
+                <li><a href="/proteccion-solar/#toldos" class="block rounded-xl px-4 py-2.5 hover:bg-netec-50 hover:text-netec-700">Toldos</a></li>
+                <li><a href="/proteccion-solar/#sombrillas" class="block rounded-xl px-4 py-2.5 hover:bg-netec-50 hover:text-netec-700">Sombrillas</a></li>
+                <li><a href="/proteccion-solar/#pergolas" class="block rounded-xl px-4 py-2.5 hover:bg-netec-50 hover:text-netec-700">Pérgolas bioclimáticas</a></li>
+                <li><a href="/proteccion-solar/#celosias" class="block rounded-xl px-4 py-2.5 hover:bg-netec-50 hover:text-netec-700">Celosías y persianas exteriores</a></li>
+                <li><a href="/proteccion-solar/#techos-de-cristal" class="block rounded-xl px-4 py-2.5 hover:bg-netec-50 hover:text-netec-700">Techos de cristal</a></li>
+                <li><a href="/proteccion-solar/#plisados" class="block rounded-xl px-4 py-2.5 hover:bg-netec-50 hover:text-netec-700">Plisados</a></li>
+              </ul>
+            </div>
+          </div>
+          <a href="/sobre-nosotros/" class="rounded-full px-3 py-2 text-ink/80 transition hover:text-netec-700">Sobre nosotros</a>
+          <a href="#contacto" class="rounded-full px-3 py-2 text-ink/80 transition hover:text-netec-700">Contacto</a>
         </nav>
 
         <div class="flex items-center gap-3">
@@ -48,13 +118,47 @@
               <svg class="size-5 group-open:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
               <svg class="hidden size-5 group-open:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
             </summary>
-            <nav aria-label="Móvil" class="absolute top-14 right-0 w-64 rounded-2xl border border-line bg-white p-2 shadow-xl">
-              <a href="/mosquiteras/" class="block rounded-xl px-4 py-3 text-sm font-medium hover:bg-netec-50">Mosquiteras</a>
-              <a href="/mosquiteras/#proteccion-solar" class="block rounded-xl px-4 py-3 text-sm font-medium hover:bg-netec-50">Protección solar</a>
-              <a href="/tipos-de-tejido/" class="block rounded-xl px-4 py-3 text-sm font-medium hover:bg-netec-50">Tipos de tejido</a>
-              <a href="/sobre-nosotros/" class="block rounded-xl px-4 py-3 text-sm font-medium hover:bg-netec-50">Sobre nosotros</a>
-              <a href="#contacto" class="block rounded-xl px-4 py-3 text-sm font-medium hover:bg-netec-50">Contacto</a>
-              <a href="tel:+34971698081" class="mt-1 block rounded-xl bg-netec-50 px-4 py-3 text-sm font-semibold text-netec-800">Llamar: 971 698 081</a>
+            <nav aria-label="Móvil" class="absolute top-14 right-0 max-h-[calc(100svh-6rem)] w-72 overflow-y-auto rounded-2xl border border-line bg-white p-2 text-sm shadow-xl">
+              <p class="px-4 pt-3 pb-1 text-[11px] font-semibold tracking-[0.18em] text-stone uppercase">Productos</p>
+              <details class="group/sub">
+                <summary class="flex cursor-pointer list-none items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-netec-50 [&::-webkit-details-marker]:hidden">Para ventanas <svg class="size-4 transition group-open/sub:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+                <div class="mb-1 ml-4 border-l border-line pl-2 text-stone">
+                  <a href="/mosquiteras-para-ventanas/" class="block rounded-lg px-3 py-2 font-medium text-ink hover:bg-netec-50">Resumen</a>
+                  <a href="/mosquiteras-para-ventanas/#marco-fijo" class="block rounded-lg px-3 py-2 hover:bg-netec-50">Marco fijo</a>
+                  <a href="/mosquiteras-para-ventanas/#abatible" class="block rounded-lg px-3 py-2 hover:bg-netec-50">Abatible y de vaivén</a>
+                  <a href="/mosquiteras-para-ventanas/#enrollable" class="block rounded-lg px-3 py-2 hover:bg-netec-50">Enrollable</a>
+                  <a href="/mosquiteras-para-ventanas/#ventanas-de-techo" class="block rounded-lg px-3 py-2 hover:bg-netec-50">Ventanas de techo</a>
+                </div>
+              </details>
+              <details class="group/sub">
+                <summary class="flex cursor-pointer list-none items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-netec-50 [&::-webkit-details-marker]:hidden">Para puertas <svg class="size-4 transition group-open/sub:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+                <div class="mb-1 ml-4 border-l border-line pl-2 text-stone">
+                  <a href="/mosquiteras-para-puertas/" class="block rounded-lg px-3 py-2 font-medium text-ink hover:bg-netec-50">Resumen</a>
+                  <a href="/mosquiteras-para-puertas/#abatible" class="block rounded-lg px-3 py-2 hover:bg-netec-50">Puerta abatible</a>
+                  <a href="/mosquiteras-para-puertas/#vaiven" class="block rounded-lg px-3 py-2 hover:bg-netec-50">Puerta de vaivén</a>
+                  <a href="/mosquiteras-para-puertas/#corredera" class="block rounded-lg px-3 py-2 hover:bg-netec-50">Corredera</a>
+                  <a href="/mosquiteras-para-puertas/#plisada" class="block rounded-lg px-3 py-2 hover:bg-netec-50">Plisada</a>
+                  <a href="/mosquiteras-para-puertas/#electrica" class="block rounded-lg px-3 py-2 hover:bg-netec-50">Enrollable eléctrica</a>
+                </div>
+              </details>
+              <a href="/tragaluces-y-especiales/" class="block rounded-xl px-4 py-3 font-medium hover:bg-netec-50">Tragaluces y especiales</a>
+              <a href="/tipos-de-tejido/" class="block rounded-xl px-4 py-3 font-medium hover:bg-netec-50">Tipos de tejido</a>
+              <div class="my-2 border-t border-line"></div>
+              <details class="group/sub">
+                <summary class="flex cursor-pointer list-none items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-netec-50 [&::-webkit-details-marker]:hidden">Protección solar <svg class="size-4 transition group-open/sub:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+                <div class="mb-1 ml-4 border-l border-line pl-2 text-stone">
+                  <a href="/proteccion-solar/" class="block rounded-lg px-3 py-2 font-medium text-ink hover:bg-netec-50">Resumen</a>
+                  <a href="/proteccion-solar/#toldos" class="block rounded-lg px-3 py-2 hover:bg-netec-50">Toldos</a>
+                  <a href="/proteccion-solar/#sombrillas" class="block rounded-lg px-3 py-2 hover:bg-netec-50">Sombrillas</a>
+                  <a href="/proteccion-solar/#pergolas" class="block rounded-lg px-3 py-2 hover:bg-netec-50">Pérgolas bioclimáticas</a>
+                  <a href="/proteccion-solar/#celosias" class="block rounded-lg px-3 py-2 hover:bg-netec-50">Celosías y persianas exteriores</a>
+                  <a href="/proteccion-solar/#techos-de-cristal" class="block rounded-lg px-3 py-2 hover:bg-netec-50">Techos de cristal</a>
+                  <a href="/proteccion-solar/#plisados" class="block rounded-lg px-3 py-2 hover:bg-netec-50">Plisados</a>
+                </div>
+              </details>
+              <a href="/sobre-nosotros/" class="block rounded-xl px-4 py-3 font-medium hover:bg-netec-50">Sobre nosotros</a>
+              <a href="#contacto" class="block rounded-xl px-4 py-3 font-medium hover:bg-netec-50">Contacto</a>
+              <a href="tel:+34971698081" class="mt-1 block rounded-xl bg-netec-50 px-4 py-3 font-semibold text-netec-800">Llamar: 971 698 081</a>
             </nav>
           </details>
         </div>
@@ -146,7 +250,7 @@
                 <span class="mt-3 text-sm font-semibold text-netec-700">Descubrir →</span>
               </div>
             </a>
-            <a href="/mosquiteras/#techo"class="marquee-card group flex flex-col overflow-hidden rounded-3xl border border-line bg-sand transition hover:-translate-y-1 hover:shadow-lg hover:shadow-netec-900/10">
+            <a href="/mosquiteras-para-ventanas/#ventanas-de-techo"class="marquee-card group flex flex-col overflow-hidden rounded-3xl border border-line bg-sand transition hover:-translate-y-1 hover:shadow-lg hover:shadow-netec-900/10">
               <img src="/img/fotos/ventana-techo.webp" alt="Hombre abriendo una ventana de techo con mosquitera" class="aspect-[4/3] w-full object-cover" width="1200" height="800" loading="lazy" />
               <div class="flex flex-1 flex-col p-5">
                 <h3 class="font-semibold group-hover:text-netec-700">Ventanas de techo</h3>
@@ -201,7 +305,7 @@
                 <span class="mt-3 text-sm font-semibold text-netec-700">Descubrir →</span>
               </div>
             </a>
-            <a tabindex="-1" href="/mosquiteras/#techo"class="marquee-card group flex flex-col overflow-hidden rounded-3xl border border-line bg-sand transition hover:-translate-y-1 hover:shadow-lg hover:shadow-netec-900/10">
+            <a tabindex="-1" href="/mosquiteras-para-ventanas/#ventanas-de-techo"class="marquee-card group flex flex-col overflow-hidden rounded-3xl border border-line bg-sand transition hover:-translate-y-1 hover:shadow-lg hover:shadow-netec-900/10">
               <img src="/img/fotos/ventana-techo.webp" alt="Hombre abriendo una ventana de techo con mosquitera" class="aspect-[4/3] w-full object-cover" width="1200" height="800" loading="lazy" />
               <div class="flex flex-1 flex-col p-5">
                 <h3 class="font-semibold group-hover:text-netec-700">Ventanas de techo</h3>
@@ -552,20 +656,18 @@
           </a>
         </div>
         <div>
-          <h2 class="text-sm font-semibold text-white">Mosquiteras</h2>
+          <h2 class="text-sm font-semibold text-white">Productos</h2>
           <ul class="mt-4 space-y-2 text-sm">
-            <li><a href="/mosquiteras/#plisada" class="hover:text-white">Plisada</a></li>
-            <li><a href="/mosquiteras/#enrollable" class="hover:text-white">Enrollable</a></li>
-            <li><a href="/mosquiteras/#corredera" class="hover:text-white">Corredera</a></li>
-            <li><a href="/mosquiteras/#techo" class="hover:text-white">Ventanas de techo</a></li>
-            <li><a href="/mosquiteras/#proteccion-solar" class="hover:text-white">Protección solar</a></li>
-            <li><a href="/mosquiteras/" class="hover:text-white">Todos los modelos</a></li>
+            <li><a href="/mosquiteras-para-ventanas/" class="hover:text-white">Mosquiteras para ventanas</a></li>
+            <li><a href="/mosquiteras-para-puertas/" class="hover:text-white">Mosquiteras para puertas</a></li>
+            <li><a href="/tragaluces-y-especiales/" class="hover:text-white">Tragaluces y especiales</a></li>
+            <li><a href="/tipos-de-tejido/" class="hover:text-white">Tipos de tejido</a></li>
+            <li><a href="/proteccion-solar/" class="hover:text-white">Protección solar</a></li>
           </ul>
         </div>
         <div>
           <h2 class="text-sm font-semibold text-white">Netec</h2>
           <ul class="mt-4 space-y-2 text-sm">
-            <li><a href="/tipos-de-tejido/" class="hover:text-white">Tipos de tejido</a></li>
             <li><a href="/sobre-nosotros/" class="hover:text-white">Sobre nosotros</a></li>
             <li><a href="#contacto" class="hover:text-white">Contacto</a></li>
           </ul>
